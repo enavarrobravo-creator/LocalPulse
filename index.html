@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LocalPulse | The Cultural Radar of Your City</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="lp-header">
+    <div class="lp-logo">
+      <img src="assets/logo.png" alt="LocalPulse logo" />
+      <span>LocalPulse</span>
+    </div>
+    <nav class="lp-nav">
+      <a href="#how">How it works</a>
+      <a href="#cities">Cities</a>
+      <a href="#partners">Partners</a>
+      <a href="#download" class="lp-btn">Download</a>
+    </nav>
+  </header>
+
+  <section class="lp-hero">
+    <div class="lp-hero-text">
+      <h1>See the culture your city is hiding.</h1>
+      <p>
+        LocalPulse is an AI-powered cultural radar that surfaces micro‑communities,
+        small events, and emerging trends that never show up on traditional maps.
+      </p>
+      <div class="lp-hero-actions">
+        <a href="#download" class="lp-btn lp-btn-primary">Download LocalPulse</a>
+        <a href="#story" class="lp-link">Read the story</a>
+      </div>
+      <p class="lp-hero-sub">
+        Available soon on iPhone and Android. Built for real people, real streets, real scenes.
+      </p>
+    </div>
+    <div class="lp-hero-image">
+      <img src="assets/app-preview.png" alt="LocalPulse app preview" />
+    </div>
+  </section>
+
+  <section id="how" class="lp-section lp-section-alt">
+    <h2>Simple by design. Deep by culture.</h2>
+    <p>
+      Enough structure to understand your city. Enough privacy to feel safe.
+      LocalPulse keeps the experience focused: detect signals, explore scenes,
+      and move carefully from there.
+    </p>
+    <div class="lp-steps">
+      <div class="lp-step">
+        <span class="lp-step-number">01</span>
+        <h3>Detect the signals</h3>
+        <p>
+          AI reads public photos, event descriptions, and local chatter to spot
+          micro‑communities and underground events.
+        </p>
+      </div>
+      <div class="lp-step">
+        <span class="lp-step-number">02</span>
+        <h3>Explore the map</h3>
+        <p>
+          Layers for street art, fashion, music, urban sports, and more—so you
+          can see how your city actually feels.
+        </p>
+      </div>
+      <div class="lp-step">
+        <span class="lp-step-number">03</span>
+        <h3>Join carefully</h3>
+        <p>
+          Safer meetups, clear event info, and community guidelines designed to
+          keep discovery exciting but grounded.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cities" class="lp-section">
+    <h2>Built for real cities and neighborhoods</h2>
+    <p>
+      LocalPulse starts with high‑energy urban areas—places where culture moves fast
+      and scenes appear overnight.
+    </p>
+    <div class="lp-city-grid">
+      <div class="lp-city-card">
+        <h3>Madrid</h3>
+        <p>Street art corridors, indie music pockets, and late‑night creative hubs.</p>
+      </div>
+      <div class="lp-city-card">
+        <h3>London</h3>
+        <p>Micro‑scenes across boroughs, from skate spots to underground venues.</p>
+      </div>
+      <div class="lp-city-card">
+        <h3>More coming</h3>
+        <p>New cities added as communities grow and local partners join.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="partners" class="lp-section lp-section-alt">
+    <h2>For cultural partners and city operators</h2>
+    <p>
+      LocalPulse offers a partner path for cultural centers, municipalities, and
+      venues that want to understand and support youth culture.
+    </p>
+    <div class="lp-partner-grid">
+      <div class="lp-partner-card">
+        <h3>Cultural centers</h3>
+        <p>Spot emerging scenes and design programs that actually match local energy.</p>
+      </div>
+      <div class="lp-partner-card">
+        <h3>Municipalities</h3>
+        <p>See neighborhood identity shifts and support inclusive cultural spaces.</p>
+      </div>
+      <div class="lp-partner-card">
+        <h3>Venues & collectives</h3>
+        <p>Reach the right communities with events, residencies, and collaborations.</p>
+      </div>
+    </div>
+    <a href="#contact" class="lp-btn">Explore partnerships</a>
+  </section>
+
+  <section id="download" class="lp-section">
+    <h2>Download LocalPulse</h2>
+    <p>
+      Join the first cultural radar communities and help shape how cities are read,
+      mapped, and felt.
+    </p>
+    <div class="lp-download-buttons">
+      <a class="lp-store-btn">Download on iPhone (coming soon)</a>
+      <a class="lp-store-btn lp-store-btn-alt">Download on Android (coming soon)</a>
+    </div>
+  </section>
+
+  <section id="contact" class="lp-section lp-section-small">
+    <h2>Get updates</h2>
+    <p>No spam—just practical LocalPulse news, city launches, and cultural insights.</p>
+    <form class="lp-form" onsubmit="return subscribe(event);">
+      <input type="email" id="email" placeholder="Email" required />
+      <button type="submit" class="lp-btn lp-btn-primary">Get updates</button>
+      <p id="form-message" class="lp-form-message"></p>
+    </form>
+  </section>
+
+  <footer class="lp-footer">
+    <p>LocalPulse — The intelligent cultural radar of your city.</p>
+    <nav>
+      <a href="#">Story</a>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Safety</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
